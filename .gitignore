@@ -1,0 +1,22 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# Build files
+dist/
+build/

@@ -1,0 +1,389 @@
+Project Gamma Meetings
+==================================================
+
+Meeting ID: MTG-101
+Project ID: gamma
+Module: User Authentication
+Date: 2024-03-04
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Team reviewed token strategies and finalized JWT-based authentication to support stateless sessions.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Improve sign-in scalability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-102
+Project ID: gamma
+Module: User Authentication
+Date: 2024-03-12
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Discussed external login support and approved OAuth 2.0 integration for social account linking.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Improve customer convenience.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-103
+Project ID: gamma
+Module: User Authentication
+Date: 2024-03-19
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Reviewed login latency and agreed to cache public key validation results in memory.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Reduce sign-in response time.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-104
+Project ID: gamma
+Module: User Authentication
+Date: 2024-03-28
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Validated fix for OAuth callback mismatch that was blocking Google sign-in.
+
+Knowledge Type: Bug Fix
+
+Expected Outcome:
+Restore reliable external login.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-105
+Project ID: gamma
+Module: Product Catalog
+Date: 2024-04-03
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Agreed to use PostgreSQL JSONB fields for flexible catalog attributes and future expansion.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Support dynamic product metadata.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-106
+Project ID: gamma
+Module: Product Catalog
+Date: 2024-04-12
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Reviewed search strategy and finalized Elasticsearch for catalog browsing and filtering.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Improve product discovery speed.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-107
+Project ID: gamma
+Module: Product Catalog
+Date: 2024-04-19
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Confirmed automatic index refresh after catalog edits to keep search results current.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Reduce stale search results.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-108
+Project ID: gamma
+Module: Product Catalog
+Date: 2024-04-28
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Approved CDN-backed image delivery and payload reduction for product detail pages.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Improve browsing performance.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-109
+Project ID: gamma
+Module: Order Management
+Date: 2024-05-04
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Team aligned on event-driven order state transitions to simplify service coordination.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Improve order traceability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-110
+Project ID: gamma
+Module: Order Management
+Date: 2024-05-12
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Kafka event publication was approved for order lifecycle updates across services.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Enable asynchronous processing.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-111
+Project ID: gamma
+Module: Order Management
+Date: 2024-05-20
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Idempotency keys were introduced to prevent duplicate checkout submissions.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Reduce accidental double orders.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-112
+Project ID: gamma
+Module: Order Management
+Date: 2024-05-29
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Resolved duplicate order creation issue seen during rapid checkout retries.
+
+Knowledge Type: Bug Fix
+
+Expected Outcome:
+Prevent customer overbilling.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-113
+Project ID: gamma
+Module: Payment Gateway
+Date: 2024-06-03
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Selected provider abstraction so payment gateways can be swapped without rewriting checkout logic.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Reduce vendor lock-in.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-114
+Project ID: gamma
+Module: Payment Gateway
+Date: 2024-06-11
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Confirmed PCI-compliant tokenization and HMAC callback validation for secure payments.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Protect payment data integrity.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-115
+Project ID: gamma
+Module: Payment Gateway
+Date: 2024-06-19
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Agreed to expand payment methods to cards, wallets, and UPI-style flows.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Increase checkout completion rate.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-116
+Project ID: gamma
+Module: Payment Gateway
+Date: 2024-06-27
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Fixed intermittent gateway timeout handling so successful transactions are not marked failed.
+
+Knowledge Type: Bug Fix
+
+Expected Outcome:
+Improve payment reliability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-117
+Project ID: gamma
+Module: Inventory System
+Date: 2024-07-03
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Separated reserved and available stock so overselling can be prevented during peak demand.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Improve fulfillment accuracy.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-118
+Project ID: gamma
+Module: Inventory System
+Date: 2024-07-12
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Approved Redis counters for low-latency stock reservation tracking.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Support fast inventory updates.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-119
+Project ID: gamma
+Module: Inventory System
+Date: 2024-07-20
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+Enabled automatic stock release on cancellation to keep availability data synchronized.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Maintain accurate inventory counts.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-120
+Project ID: gamma
+Module: Inventory System
+Date: 2024-07-28
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+Introduced batch inventory sync for large catalog imports to reduce write overhead.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Speed up bulk updates.
+
+------------------------------------------------------------

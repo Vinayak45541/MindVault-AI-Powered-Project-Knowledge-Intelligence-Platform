@@ -1,0 +1,387 @@
+Meeting ID: MTG-101
+            Project ID: beta
+            Module: User Management Module
+            Date: 2024-02-10
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in user management module and discussed implemented sso integration using saml 2.0 for enterprise customer login.. The group agreed that this change would enable seamless enterprise sign-in..
+
+            Knowledge Type: Technology
+
+            Expected Outcome:
+            Enable seamless enterprise sign-in.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-102
+            Project ID: beta
+            Module: Analytics Dashboard
+            Date: 2024-02-17
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in analytics dashboard and discussed the team finalized customer-level drill-down for usage and billing trends.. The group agreed that this change would support account review workflows..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Support account review workflows.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-103
+            Project ID: beta
+            Module: Usage Tracking System
+            Date: 2024-02-25
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in usage tracking system and discussed the team agreed to track data, voice, and sms usage through a unified usage ledger.. The group agreed that this change would simplify customer billing correlation..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Simplify customer billing correlation.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-104
+            Project ID: beta
+            Module: Billing Engine
+            Date: 2024-03-02
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in billing engine and discussed billing export now supports csv and pdf outputs for enterprise customers.. The group agreed that this change would improve reporting flexibility..
+
+            Knowledge Type: Module Update
+
+            Expected Outcome:
+            Improve reporting flexibility.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-105
+            Project ID: beta
+            Module: Notification Service
+            Date: 2024-03-09
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in notification service and discussed integrated sms gateway api for overdue payment alerts.. The group agreed that this change would reach customers quickly..
+
+            Knowledge Type: Technology
+
+            Expected Outcome:
+            Reach customers quickly.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-106
+            Project ID: beta
+            Module: Notification Service
+            Date: 2024-03-18
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in notification service and discussed we decided to separate payment alerts from marketing notifications to preserve transactional priority.. The group agreed that this change would avoid delayed critical alerts..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Avoid delayed critical alerts.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-107
+            Project ID: beta
+            Module: User Management Module
+            Date: 2024-03-25
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in user management module and discussed introduced mfa support using totp for administrator accounts.. The group agreed that this change would strengthen account security..
+
+            Knowledge Type: Technology
+
+            Expected Outcome:
+            Strengthen account security.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-108
+            Project ID: beta
+            Module: Notification Service
+            Date: 2024-04-01
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in notification service and discussed the team agreed to use template-based messaging for all customer notifications.. The group agreed that this change would ensure consistent communication..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Ensure consistent communication.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-109
+            Project ID: beta
+            Module: Notification Service
+            Date: 2024-04-06
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in notification service and discussed implemented dead-letter queue processing for failed notifications.. The group agreed that this change would avoid silent message loss..
+
+            Knowledge Type: Technology
+
+            Expected Outcome:
+            Avoid silent message loss.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-110
+            Project ID: beta
+            Module: Billing Engine
+            Date: 2024-04-15
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in billing engine and discussed reduced database writes by buffering ledger entries before commit.. The group agreed that this change would lower transaction overhead..
+
+            Knowledge Type: Optimization
+
+            Expected Outcome:
+            Lower transaction overhead.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-111
+            Project ID: beta
+            Module: Analytics Dashboard
+            Date: 2024-04-21
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in analytics dashboard and discussed reduced dashboard load time by caching aggregate queries.. The group agreed that this change would improve user experience..
+
+            Knowledge Type: Optimization
+
+            Expected Outcome:
+            Improve user experience.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-112
+            Project ID: beta
+            Module: User Management Module
+            Date: 2024-04-27
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in user management module and discussed the team finalized role-based access controls for subscriber support operators.. The group agreed that this change would prevent unauthorized access to customer accounts..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Prevent unauthorized access to customer accounts.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-113
+            Project ID: beta
+            Module: Billing Engine
+            Date: 2024-05-04
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in billing engine and discussed the team agreed to calculate charges in a recurring batch window instead of real-time writes.. The group agreed that this change would reduce contention during peak usage..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Reduce contention during peak usage.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-114
+            Project ID: beta
+            Module: User Management Module
+            Date: 2024-05-13
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in user management module and discussed tenant onboarding form now validates company domain and contract id.. The group agreed that this change would reduce invalid customer registrations..
+
+            Knowledge Type: Module Update
+
+            Expected Outcome:
+            Reduce invalid customer registrations.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-115
+            Project ID: beta
+            Module: Analytics Dashboard
+            Date: 2024-05-19
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in analytics dashboard and discussed usage trend graphs now show per-city segmentation.. The group agreed that this change would improve account insights..
+
+            Knowledge Type: Module Update
+
+            Expected Outcome:
+            Improve account insights.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-116
+            Project ID: beta
+            Module: Billing Engine
+            Date: 2024-05-27
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in billing engine and discussed we decided to adopt postgresql for invoice generation due to strong transactional consistency.. The group agreed that this change would ensure accurate billing records..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Ensure accurate billing records.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-117
+            Project ID: beta
+            Module: Billing Engine
+            Date: 2024-06-03
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+            Discussion:
+            Team reviewed current work in billing engine and discussed recharge ledger reconciliation now includes failed payment retries.. The group agreed that this change would improve financial accuracy..
+
+            Knowledge Type: Module Update
+
+            Expected Outcome:
+            Improve financial accuracy.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-118
+            Project ID: beta
+            Module: Notification Service
+            Date: 2024-06-08
+
+            Participants:
+            Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in notification service and discussed optimized template rendering through precompiled message formats.. The group agreed that this change would improve throughput..
+
+            Knowledge Type: Optimization
+
+            Expected Outcome:
+            Improve throughput.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-119
+            Project ID: beta
+            Module: Usage Tracking System
+            Date: 2024-06-15
+
+            Participants:
+            Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+            Discussion:
+            Team reviewed current work in usage tracking system and discussed reduced memory usage in mediation consumers through streaming parsers.. The group agreed that this change would improve service stability..
+
+            Knowledge Type: Optimization
+
+            Expected Outcome:
+            Improve service stability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-120
+            Project ID: beta
+            Module: Usage Tracking System
+            Date: 2024-06-24
+
+            Participants:
+            Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+            Discussion:
+            Team reviewed current work in usage tracking system and discussed we chose to normalize usage events before persistence to avoid duplicate charge records.. The group agreed that this change would improve downstream billing accuracy..
+
+            Knowledge Type: Decision
+
+            Expected Outcome:
+            Improve downstream billing accuracy.

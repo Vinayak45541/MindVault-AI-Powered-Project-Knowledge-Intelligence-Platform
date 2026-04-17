@@ -1,0 +1,384 @@
+Meeting ID: MTG-101
+Project ID: alpha
+Module: Authentication Module
+Date: 2024-01-12
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+The team finalized JWT-based authentication and agreed to keep the login flow stateless using rotating refresh tokens.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Reduce session overhead and improve scalability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-102
+Project ID: alpha
+Module: Authentication Module
+Date: 2024-02-09
+
+Participants:
+Rahul Sharma — Tech Lead
+Kiran Patel — QA Engineer
+Anita Verma — Backend Developer
+
+Discussion:
+The group reviewed MFA rollout for high-risk accounts and aligned on TOTP with recovery codes as the fallback path.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Strengthen account security.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-103
+Project ID: alpha
+Module: Authentication Module
+Date: 2024-03-19
+
+Participants:
+Anita Verma — Backend Developer
+Rahul Sharma — Tech Lead
+
+Discussion:
+The team inspected token validation failures from load tests and agreed to add clock-skew handling across instances.
+
+Knowledge Type: Bug Fix
+
+Expected Outcome:
+Make validation reliable.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-104
+Project ID: alpha
+Module: Authentication Module
+Date: 2024-05-07
+
+Participants:
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+Discussion:
+The team compared rate-limiting strategies and confirmed login throttling to prevent brute-force attempts.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Reduce unauthorized access attempts.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-105
+Project ID: alpha
+Module: Payment Processing Engine
+Date: 2024-01-24
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+The team reviewed transaction storage options and selected PostgreSQL because settlement records require strong ACID guarantees.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Preserve payment integrity.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-106
+Project ID: alpha
+Module: Payment Processing Engine
+Date: 2024-02-28
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The group analyzed duplicate submission issues and agreed to add idempotency keys to the payment API.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Avoid double-charging.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-107
+Project ID: alpha
+Module: Payment Processing Engine
+Date: 2024-04-11
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The team discussed gateway timeout behavior and decided to introduce a circuit breaker for external payment calls.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Reduce outage impact.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-108
+Project ID: alpha
+Module: Payment Processing Engine
+Date: 2024-06-05
+
+Participants:
+Rahul Sharma — Tech Lead
+Kiran Patel — QA Engineer
+
+Discussion:
+The team validated settlement reconciliation and confirmed payment status tracking for pending, captured, failed, and reversed states.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Improve financial reporting accuracy.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-109
+Project ID: alpha
+Module: Fraud Detection System
+Date: 2024-02-13
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+The team reviewed fraud explainability requirements and agreed that a hybrid rule-plus-score approach is safer for auditability.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Improve auditability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-110
+Project ID: alpha
+Module: Fraud Detection System
+Date: 2024-03-15
+
+Participants:
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+Discussion:
+The group examined burst traffic patterns and decided to use Redis-based rate limiting for suspicious spikes.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Block abnormal spikes.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-111
+Project ID: alpha
+Module: Fraud Detection System
+Date: 2024-04-19
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The team tuned the fraud threshold after sandbox review to reduce false positives before rollout.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Lower unnecessary customer blocks.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-112
+Project ID: alpha
+Module: Fraud Detection System
+Date: 2024-06-12
+
+Participants:
+Rahul Sharma — Tech Lead
+Kiran Patel — QA Engineer
+Anita Verma — Backend Developer
+
+Discussion:
+The team confirmed that real-time risk scoring should be deployed before final acceptance testing.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Flag risky transactions earlier.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-113
+Project ID: alpha
+Module: Notification Service
+Date: 2024-02-21
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+
+Discussion:
+The team decided to deliver notifications by email first and fall back to SMS if email delivery fails.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Improve notification reachability.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-114
+Project ID: alpha
+Module: Notification Service
+Date: 2024-03-24
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The group agreed to separate payment alerts from system notices using dedicated Kafka topics.
+
+Knowledge Type: Technology
+
+Expected Outcome:
+Reduce notification coupling.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-115
+Project ID: alpha
+Module: Notification Service
+Date: 2024-05-03
+
+Participants:
+Rahul Sharma — Tech Lead
+Kiran Patel — QA Engineer
+
+Discussion:
+The team discussed retry behavior and finalized exponential backoff for outbound notification jobs.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Improve delivery success.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-116
+Project ID: alpha
+Module: Notification Service
+Date: 2024-06-18
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The team confirmed that failed notification messages must move into a dead-letter queue for replay and audit.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Preserve failed messages.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-117
+Project ID: alpha
+Module: Reporting Dashboard
+Date: 2024-02-26
+
+Participants:
+Anita Verma — Backend Developer
+Rahul Sharma — Tech Lead
+
+Discussion:
+The team agreed to provide PDF and Excel export options so finance and operations teams can review reports offline.
+
+Knowledge Type: Decision
+
+Expected Outcome:
+Support reporting workflows.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-118
+Project ID: alpha
+Module: Reporting Dashboard
+Date: 2024-04-05
+
+Participants:
+Kiran Patel — QA Engineer
+Rahul Sharma — Tech Lead
+
+Discussion:
+The group reviewed dashboard latency and chose to cache aggregate calculations to improve load times.
+
+Knowledge Type: Optimization
+
+Expected Outcome:
+Improve dashboard speed.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-119
+Project ID: alpha
+Module: Reporting Dashboard
+Date: 2024-05-16
+
+Participants:
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The team confirmed that summary cards should show success, failure, and pending totals on the dashboard.
+
+Knowledge Type: Module Update
+
+Expected Outcome:
+Improve visibility.
+
+------------------------------------------------------------
+
+Meeting ID: MTG-120
+Project ID: alpha
+Module: Reporting Dashboard
+Date: 2024-06-21
+
+Participants:
+Rahul Sharma — Tech Lead
+Anita Verma — Backend Developer
+Kiran Patel — QA Engineer
+
+Discussion:
+The team checked monthly totals and identified a timezone-related mismatch that needed correction before release.
+
+Knowledge Type: Bug Fix
+
+Expected Outcome:
+Keep reports accurate.
+
+------------------------------------------------------------
